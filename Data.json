@@ -1,0 +1,386 @@
+   [
+  {
+    "nome": "JavaScript",
+    "descricao": "O JS é a Linguagem da Web",
+    "data_criacao": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "web"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "O Python é a Linguagem da ciência de dados e IA",
+    "data_criacao": "1991",
+    "link": "https://docs.python.org/pt-br/3/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "data science",
+      "ia"
+    ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem versátil usada em sistemas corporativos e Android",
+    "data_criacao": "1995",
+    "link": "https://docs.oracle.com/en/java/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "mobile",
+      "enterprise"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "Linguagem da Microsoft para aplicações .NET e jogos",
+    "data_criacao": "2000",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "games",
+      ".net"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descricao": "Linguagem de script popular para desenvolvimento web no lado do servidor",
+    "data_criacao": "1995",
+    "link": "https://www.php.net/manual/pt_BR/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "web"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset do JavaScript que adiciona tipagem estática",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/docs/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend"
+    ]
+  },
+  {
+    "nome": "C++",
+    "descricao": "Linguagem de alto desempenho para softwares de sistema e jogos",
+    "data_criacao": "1985",
+    "link": "https://isocpp.org/std/the-standard",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "desempenho",
+      "games"
+    ]
+  },
+  {
+    "nome": "Ruby",
+    "descricao": "Conhecida pela sua sintaxe elegante e o framework Ruby on Rails",
+    "data_criacao": "1995",
+    "link": "https://www.ruby-lang.org/pt/documentation/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "web"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca JavaScript para construção de interfaces de usuário baseada em componentes.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "javascript",
+      "ui",
+      "meta"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução JavaScript assíncrono e orientado a eventos para construir aplicações de rede escaláveis.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/en/",
+    "tags": [
+      "backend",
+      "runtime",
+      "servidor",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada e concorrente, desenvolvida pelo Google, ideal para sistemas de rede e microsserviços.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "google"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança, desempenho e concorrência, garantindo segurança de memória sem garbage collector.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "segurança",
+      "desempenho"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional de código aberto, conhecido por sua robustez e extensibilidade.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "opensource"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, altamente escalável e flexível para dados não estruturados.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres leves e portáteis.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "devops",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Sistema de orquestração de contêineres open source, automatizando a implantação, dimensionamento e gerenciamento.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud computing",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "iac",
+      "devops",
+      "cloud computing",
+      "gerenciamento"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua simplicidade e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "ui",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework completo e robusto, mantido pelo Google, para construir aplicações web de página única (SPAs).",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "frontend",
+      "framework",
+      "typescript",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para o desenvolvimento de aplicativos iOS, macOS, watchOS e tvOS.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "ios"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e pragmática, oficialmente suportada pelo Google para o desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "mobile",
+      "android"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados NoSQL de código aberto em memória, usado como cache, broker de mensagens e armazenamento de sessão.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "cache",
+      "chave-valor",
+      "desempenho"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs, permitindo que o cliente solicite exatamente os dados de que precisa.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "query language",
+      "backend",
+      "transmissão de dados"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming distribuída tolerante a falhas, usada para pipelines de dados em tempo real e microsserviços.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless que permite executar código sem provisionar ou gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "aws",
+      "funções"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React para produção que suporta renderização no lado do servidor (SSR) e geração de sites estáticos (SSG).",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "react",
+      "ssr",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a criação de aplicações Spring independentes e de nível de produção com configuração mínima.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microserviços",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um compilador que converte componentes declarativos em código JavaScript eficiente no tempo de construção, sem virtual DOM.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "frontend",
+      "compilador",
+      "framework",
+      "desempenho"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído, fundamental para rastrear mudanças no código-fonte durante o desenvolvimento.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "devops",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "FastAPI",
+    "descricao": "Framework web moderno e rápido para construir APIs em Python, baseado em tipagem padrão.",
+    "data_criacao": "2018",
+    "link": "https://fastapi.tiangolo.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "api",
+      "desempenho"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação otimizada para cliente, usada principalmente com o framework Flutter para desenvolvimento móvel.",
+    "data_criacao": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "frontend",
+      "google"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "SDK de UI do Google para construir aplicativos nativos compilados para celular, web e desktop a partir de uma única base de código.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "ui",
+      "dart",
+      "multiplataforma"
+    ]
+  }
+]
